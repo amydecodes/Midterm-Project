@@ -1,0 +1,86 @@
+# The Late Night Snack Bot Decision Quiz by Amy Ramos-Mayorga & Myles O'Neal (Team Mamy)
+
+
+
+
+print("Greetings from your Late Night Snack Bot, Mamy Ramsey!")
+print("Do you want to eat?")
+
+
+hunger = int(input("Rate your hunger on a scale from 1-10: "))
+effort = input("Do you want to cook? (yes/no) ")
+protein = input("What protein do you have? (eggs, ham, or none): ")
+
+
+if hunger <= 5:
+    if effort == "no":
+        if protein == "eggs":
+            print("You are going to have to cook, but can have hard-boiled eggs. Ingredients: eggs, water, salt, pepper, hot sauce, AND A SIDE OF 10 GRAPES. ")
+        if protein == "ham":   
+            print("You can have a slice of ham. Ingredients: ham and A SIDE OF GRAPES. ")
+        else: 
+            print("You can have grapes. Ingredients: grapes AND A SIDE OF 10 MORE GRAPES. ")
+
+    elif effort == "yes":
+        if protein == "eggs":
+            print("You are going to have to cook, but you can have hard-boiled eggs on toast. Ingredients: eggs, water, salt, and pepper, hot sauce, bread, avocado, AND A SIDE OF 10 GRAPES. ")
+        elif protein == "ham":
+            print("You can have ham and eggs. Ingredients: ham, eggs, oil, salt, pepper, hot sauce, AND A SIDE OF 10 GRAPES.")
+        else: 
+            print("You will need to do this the night before, but you can use frozen grapes. Ingredients: grapes AND A SIDE OF 10 MORE GRAPES.")
+
+
+elif hunger >= 6:
+    if effort == "no":
+        if protein == "eggs":
+            print("You can have scrambled eggs. Ingredients: eggs, salt, pepper, cheese, oil, ketchup, hot sauce, AND A SIDE OF 10 GRAPES.")
+        elif protein == "ham":
+            print("You can have a basic ham sandwich. Ingredients: bread, ham, mayonnaise, AND A SIDE OF 10 GRAPES.")
+        else: 
+            print("You can have a cup of Greek yogurt. Ingredients: yogurt, fruit, honey, granola, AND A SIDE OF 10 GRAPES.")
+
+
+    elif effort == "yes":
+        if protein == "eggs": 
+            print("You can have a bacon, egg, and cheese sandwich. Ingredients: bacon, eggs, salt, pepper, hot sauce, AND A SIDE OF 10 GRAPES.")
+        elif protein == "ham":
+            print("You can have a grilled ham sandwich. Ingredients: ham, bread, mayonnaise, tomato, peppers, lettuce, cheese, AND A SIDE OF 10 GRAPES. ")
+        else: 
+            print("You can have a strawberry, banana, and pineapple smoothie. Ingredients: strawberry, ½ cup of pineapples, ½ cup of strawberries, 1 banana, milk of your choice, AND A SIDE OF 10 GRAPES.")
+
+
+
+print("Provecho! (Enjoy)")
+print("See you again later, I know we will:)")
+
+
+
+
+# effort
+no- no cooking
+yes- stove
+
+# protein
+-yogurt
+-eggs
+-ham
+
+# common ingredients 
+-bacon
+-butter
+-cheese
+-lime
+-mayo
+-onion
+-garlic
+-ketchup
+-soysauce
+-hot sauce
+-jelly 
+-pb
+-water
+-milk
+
+
+
+grapes
